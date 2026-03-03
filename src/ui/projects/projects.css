@@ -1,26 +1,75 @@
 @import url("../../variables.css");
 
-.feature li {
-  list-style: none;
-  padding-left: 1vw;
+.projectsPage {
+  padding: 3rem 0;
 }
 
-.feature h4 {
+.projectsHeader {
+  max-width: 800px;
+  margin-bottom: 2rem;
+}
+
+.projectsHeader .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin: 0 0 0.5rem;
+}
+
+.projectsHeader h2 {
+  margin: 0 0 0.75rem;
+  line-height: 1.2;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+}
+
+.projectsHeader p {
   margin: 0;
-  padding-bottom: 5px;
+  font-size: 1.05rem;
+  line-height: 1.5;
 }
 
-.feature p {
+.projectGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.projectCard {
+  border: 1px solid color-mix(in srgb, var(--text-color) 25%, transparent);
+  background: color-mix(in srgb, var(--off-bg-color) 35%, transparent);
+  border-radius: 0.9rem;
+  padding: 1rem;
+}
+
+.projectCard h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.projectCard .summary {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.projectSection h4 {
+  margin: 0.8rem 0 0.3rem;
+}
+
+.projectSection p {
   margin: 0;
-  padding: 0;
+  line-height: 1.45;
 }
 
-.project {
-  padding-left: 1vw;
-  border-bottom: solid;
-  padding-bottom: 2vh;
+.projectSection ul {
+  margin: 0;
+  padding-left: 1.15rem;
 }
 
-.feature {
-    padding-bottom: 1vh;
+.projectCard a {
+  display: inline-block;
+  margin-top: 0.9rem;
+  font-weight: 600;
+  text-underline-offset: 3px;
 }

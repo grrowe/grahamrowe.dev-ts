@@ -15,8 +15,8 @@ function Home() {
         <Link className="ctaButton primary" to="/contact">
           Let&apos;s talk about your project
         </Link>
-        <Link className="ctaButton secondary" to="/projects">
-          View my work
+        <Link className="ctaButton secondary" to="/contact">
+          Start a conversation
         </Link>
       </div>
     </section>
