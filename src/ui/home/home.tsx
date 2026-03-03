@@ -1,20 +1,25 @@
+import { Link } from "react-router-dom";
 import "./home.css";
 
 function Home() {
   return (
-    <div id="home-header">
-      <h1>{`Hi, my name is <Graham Rowe /> 👋`}</h1>
-      <div>
-        I'm a full-stack developer living near Indianapolis. I build websites
-        and applications that are fast, functional, and easy to use. From
-        creating clean, responsive designs to solving tough backend challenges,
-        I enjoy every part of the development process. If you're interested in
-        working together,{" "}
-        <a style={{ textDecoration: "underline" }} href="/contact">
-          let's chat.
-        </a>
+    <section id="home-header">
+      <p className="eyebrow">Senior Full-Stack Engineer</p>
+      <h1>Building fast, revenue-ready web apps.</h1>
+      <p className="homeCopy">
+        I help startups and teams ship reliable products across frontend,
+        backend, and integrations—without the usual bottlenecks.
+      </p>
+
+      <div className="homeCtaRow">
+        <Link className="ctaButton primary" to="/contact">
+          Let&apos;s talk about your project
+        </Link>
+        <Link className="ctaButton secondary" to="/projects">
+          View my work
+        </Link>
       </div>
-    </div>
+    </section>
   );
 }
 
