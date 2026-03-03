@@ -26,20 +26,13 @@ const Footer = ({ theme }: FooterProps) => {
         <div>
           <p className="footerText">
             Wanna check out the{" "}
-            <span
-              style={{ cursor: "pointer", textDecoration: "underline" }}
-              onClick={() => {
-                window &&
-                  window
-                    .open(
-                      "https://github.com/grrowe/grahamrowe.dev-ts",
-                      "_blank"
-                    )!
-                    .focus();
-              }}
+            <a
+              href="https://github.com/grrowe/grahamrowe.dev-ts"
+              target="_blank"
+              rel="noreferrer"
             >
               source code?
-            </span>
+            </a>
           </p>
           <SourceCode
             link="https://github.com/grrowe/grahamrowe.dev-ts"

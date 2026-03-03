@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { setPageMeta } from "../../utils/seo";
 import "./projects.css";
 
 type Project = {
@@ -80,6 +82,13 @@ const projects: Project[] = [
 ];
 
 const Projects = () => {
+  useEffect(() => {
+    setPageMeta(
+      "Projects | Graham Rowe",
+      "A selection of Graham Rowe's full-stack software projects, including product modernization, internal platforms, and business workflow tools."
+    );
+  }, []);
+
   return (
     <section className="projectsPage">
       <header className="projectsHeader">

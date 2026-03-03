@@ -87,6 +87,7 @@ const ContactForm = () => {
               value={formData.name}
               onChange={handleChange}
               placeholder="Your Name"
+              aria-label="Your name"
               required
             />
             <input
@@ -95,6 +96,7 @@ const ContactForm = () => {
               value={formData.email}
               onChange={handleChange}
               placeholder="Your Email"
+              aria-label="Your email"
               required
             />
           </div>
@@ -106,6 +108,7 @@ const ContactForm = () => {
               value={formData.company}
               onChange={handleChange}
               placeholder="Company (optional)"
+              aria-label="Company"
             />
 
             <input
@@ -114,9 +117,15 @@ const ContactForm = () => {
               value={formData.timeline}
               onChange={handleChange}
               placeholder="Timeline (optional)"
+              aria-label="Timeline"
             />
 
-            <select name="budget" value={formData.budget} onChange={handleChange}>
+            <select
+              name="budget"
+              value={formData.budget}
+              onChange={handleChange}
+              aria-label="Budget"
+            >
               <option value="">Budget (optional)</option>
               <option value="Under $5k">Under $5k</option>
               <option value="$5k - $15k">$5k - $15k</option>
@@ -130,6 +139,7 @@ const ContactForm = () => {
             value={formData.message}
             onChange={handleChange}
             placeholder="Tell me a bit about your project"
+            aria-label="Project details"
             required
           />
 

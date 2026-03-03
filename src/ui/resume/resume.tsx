@@ -1,6 +1,8 @@
+import { useEffect } from "react";
 import "./resume.css";
 
 import DownloadResume from "../components/downloadResume.tsx";
+import { setPageMeta } from "../../utils/seo";
 
 type Role = {
   title: string;
@@ -104,6 +106,13 @@ const skills = [
 ];
 
 const Resume = () => {
+  useEffect(() => {
+    setPageMeta(
+      "Resume | Graham Rowe",
+      "Experience, technical skills, and career history for Graham Rowe, Senior Software Engineer."
+    );
+  }, []);
+
   return (
     <section id="resumeContent">
       <div id="leftWrapper">
