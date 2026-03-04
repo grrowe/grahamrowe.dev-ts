@@ -32,20 +32,20 @@ function App() {
   };
 
   return (
-    <div id="container">
-      <Header
-        toggleTheme={toggleTheme}
-        theme={theme}
-        navLinks={[
-          { label: "Home", href: "/" },
-          { label: "Projects", href: "/projects" },
-          { label: "Resume", href: "/my-creds" },
-          // { label: "About", href: "/about" }, redacted, I think it is overkill
-          { label: "Contact", href: "/contact" },
-        ]}
-      />
-      <div id="content">
-        <BrowserRouter>
+    <BrowserRouter>
+      <div id="container">
+        <Header
+          toggleTheme={toggleTheme}
+          theme={theme}
+          navLinks={[
+            { label: "Home", href: "/" },
+            { label: "Projects", href: "/projects" },
+            { label: "Resume", href: "/my-creds" },
+            // { label: "About", href: "/about" }, redacted, I think it is overkill
+            { label: "Contact", href: "/contact" },
+          ]}
+        />
+        <div id="content">
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/contact" element={<Contact />} />
@@ -54,11 +54,11 @@ function App() {
             <Route path="/projects" element={<Projects />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
-        </BrowserRouter>
-      </div>
+        </div>
 
-      <Footer theme={theme} />
-    </div>
+        <Footer theme={theme} />
+      </div>
+    </BrowserRouter>
   );
 }
 

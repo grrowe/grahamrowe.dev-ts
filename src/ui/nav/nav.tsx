@@ -1,4 +1,5 @@
 import "./nav.css";
+import { NavLink } from "react-router-dom";
 
 import { Moon, Sun } from "../components/footerSocials";
 
@@ -28,16 +29,21 @@ const Header = ({
         <nav>
           <div id="navLinks">
             {navLinks.map((link) => (
-              <span>
-                <a className="navLink" href={link.href}>
+              <span key={link.href}>
+                <NavLink className="navLink" to={link.href}>
                   {link.label}
-                </a>
+                </NavLink>
               </span>
             ))}
           </div>
           <br />
           <div className="darkModeButton">
-            <button className="toggleDarkMode" onClick={toggleTheme}>
+            <button
+              className="toggleDarkMode"
+              onClick={toggleTheme}
+              type="button"
+              aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
+            >
               {theme === "dark" ? (
                 <Moon dark={theme !== "dark" ? true : false} />
               ) : (

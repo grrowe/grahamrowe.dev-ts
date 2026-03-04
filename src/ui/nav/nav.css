@@ -28,6 +28,11 @@
   text-decoration: none;
 }
 
+.navLink.active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .toggleDarkMode {
   background-color: var(--invert-bg-color);
 }
@@ -77,7 +82,7 @@ nav {
 
 @media screen and (max-width: 600px) {
   #nav #navLinks {
-    margin-left: vw;
+    margin-left: 0;
     width: 50vw;
   }
 }

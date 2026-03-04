@@ -1,53 +1,113 @@
 #resumeContent {
-  display: flex;
-  flex-direction: row;
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr);
+  gap: 1rem;
   min-height: 65vh;
-  margin-top: 1em;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
 }
 
-#leftWrapper {
-  width: 60vw;
-  margin-right: 2vw;
-}
-
+#leftWrapper,
 #rightWrapper {
-  width: 20vw;
+  min-width: 0;
 }
 
-.title h1 {
-  margin: 0px;
+.title {
+  margin-bottom: 1rem;
+}
+
+.title .eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.title h1,
+.title h2 {
+  margin: 0;
 }
 
 .title h2 {
-  margin: 0px;
+  opacity: 0.82;
+  font-weight: 500;
 }
 
-.tab {
-  padding-left: 1.5rem;
+.workExp h3,
+.education h3,
+.asideCard h3 {
+  margin: 0 0 0.7rem;
 }
 
-.negTab {
-  margin-left: -1rem;
+.experienceCard,
+.asideCard {
+  border: 1px solid color-mix(in srgb, var(--text-color) 22%, transparent);
+  border-radius: 0.9rem;
+  background: color-mix(in srgb, var(--off-bg-color) 35%, transparent);
+  padding: 1rem;
+  margin-bottom: 0.8rem;
 }
 
-.darkColor {
-  color: #6b6b6b;
+.experienceCard h4 {
+  margin: 0 0 0.4rem;
 }
 
-.noMarginTop {
-  margin-bottom: 0.5rem;
+.experienceCard h4 span {
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+.roleBlock + .roleBlock {
+  margin-top: 0.8rem;
+  border-top: 1px dashed color-mix(in srgb, var(--text-color) 20%, transparent);
+  padding-top: 0.8rem;
+}
+
+.roleHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  align-items: baseline;
+}
+
+.roleHeader h5 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.roleHeader p,
+.education .period {
+  margin: 0;
+  opacity: 0.8;
+  font-size: 0.95rem;
+}
+
+.roleBlock ul,
+.skillsList {
+  margin: 0.5rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.roleBlock li,
+.skillsList li {
+  margin-bottom: 0.35rem;
+  line-height: 1.4;
 }
 
 .skillWrapper {
   display: flex;
   flex-direction: column;
-  margin-top: -5px;
+  gap: 0.25rem;
+  margin-bottom: 0.7rem;
 }
 
 .skillWrapper h4 {
-  margin-bottom: 0px;
+  margin: 0;
 }
 
-.skillsList {
-  margin-bottom: 4rem;
+@media (max-width: 920px) {
+  #resumeContent {
+    grid-template-columns: 1fr;
+  }
 }
